@@ -123,6 +123,15 @@ You can also use the scripts on their own: write an `atlas.json` by hand (see th
 python skills/project-atlas/scripts/render_atlas.py atlas.json --out "<vault>/Project Atlas/<Project>"
 ```
 
+## Roadmap
+
+- **More real projects.** Test on many open-source projects of different shapes (Python and TypeScript libraries, monorepos, Go and Rust services, n8n automations) and fix what breaks.
+- **Contributor atlases.** Example atlases of well-known open-source projects, so first-time contributors can see how a project fits together before they read the code.
+- **Large repositories.** Split the survey so big codebases fit, and refresh only what changed.
+- **Evals.** A test suite for when the skill should start, the shape of its output and drift detection, run on every change.
+
+Have a project you'd like to see mapped? Open an [issue](https://github.com/AtaxanKitord/project-atlas/issues).
+
 ## Feedback
 
 Project Atlas is written and maintained by AtaXan. Ideas and bug reports are very welcome as [issues](https://github.com/AtaxanKitord/project-atlas/issues), especially:
